@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人作品集 - 创意与技术的结合</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Font Awesome 图标库 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* 语言切换按钮样式 */
+        #language-toggle {
+            background: transparent;
+            border: 2px solid #0ff;
+            color: #0ff;
+            padding: 0.5rem 1rem;
+            cursor: pointer;
+            border-radius: 4px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            margin-left: 1rem;
+        }
+        
+        #language-toggle:hover {
+            background-color: rgba(0, 255, 255, 0.1);
+            transform: translateY(-2px);
+            box-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+        }
+        
+        /* 主题切换按钮样式 */
+        #theme-toggle {
+            background: transparent;
+            border: 2px solid #0ff;
+            color: #0ff;
+            padding: 0.5rem;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+        
+        #theme-toggle:hover {
+            background-color: rgba(0, 255, 255, 0.1);
+            transform: translateY(-2px);
+            box-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+        }
+        
+        /* 移动菜单下的按钮样式 */
+        @media (max-width: 768px) {
+            #language-toggle {
+                position: static;
+                margin-left: 0;
+                padding: 0.3rem 0.8rem;
+                font-size: 0.9rem;
+            }
+            
+            #theme-toggle {
+                margin-left: 0;
+                margin-top: 1rem;
+                padding: 0.3rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+        <div class="logo">
+            <h1 data-lang="logoText">我的作品集</h1>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home" data-lang="navHome">首页</a></li>
+            <li><a href="#personal" data-lang="navPersonal">个人页面</a></li>
+            <li><a href="#projects" data-lang="navProjects">作品展示</a></li>
+            <li><a href="#contact" data-lang="navContact">联系方式</a></li>
+            <li>
+                <button id="language-toggle">English</button>
+            </li>
+            <li>
+                <button id="theme-toggle" class="theme-toggle" aria-label="切换主题">
+                    <i class="fas fa-sun"></i>
+                </button>
+            </li>
+        </ul>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p data-lang="welcome">欢迎来到我的作品集</p>
+            <h2><span data-lang="hello">你好，我是</span><span class="highlight">Python Developer</span></h2>
+            <p data-lang="description">专注于消息中间件开发、实时数据处理系统和高可用架构设计</p>
+            <a href="#projects" class="btn-primary" data-lang="viewWorks">查看我的作品</a>
+        </div>
+    </section>
+
+    <section id="personal" class="about">
+        <div class="container">
+            <h2 data-lang="aboutTitle">个人页面</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="images/个人页面.png" alt="个人页面" class="avatar">
+                </div>
+                <div class="about-text">
+                    <p data-lang="aboutDesc1">Python Developer，专注于消息中间件开发、实时数据处理系统和高可用架构设计。</p>
+                    <p data-lang="aboutDesc2">喜欢装，最爱深夜emo。</p>
+                    <div class="skills">
+                        <h3 data-lang="skillsTitle">专业技能</h3>
+                        <div class="skill-list">
+                            <span class="skill level-1">Python</span>
+                            <span class="skill level-1">MongoDB</span>
+                            <span class="skill level-2">Next.js</span>
+                            <span class="skill level-2">ElasticSearch</span>
+                            <span class="skill level-3">Rust</span>
+                            <span class="skill level-3">Java</span>
+                            <span class="skill level-3">Hadoop</span>
+                            <span class="skill level-3">Spark</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 data-lang="projectsTitle">作品展示</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <img src="images/project1.png" alt="项目1">
+                    <div class="project-info">
+                        <h3 data-lang="project1Title">电商网站设计</h3>
+                        <p data-lang="project1Desc">一个现代化的电商平台，具有流畅的用户体验和精美的界面设计。</p>
+                        <a href="#" class="btn-secondary" data-lang="projectDetails">查看详情</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="images/project2.png" alt="项目2">
+                    <div class="project-info">
+                        <h3 data-lang="project2Title">移动应用界面</h3>
+                        <p data-lang="project2Desc">为健康追踪应用设计的直观易用的用户界面。</p>
+                        <a href="#" class="btn-secondary" data-lang="projectDetails">查看详情</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="images/project3.png" alt="项目3">
+                    <div class="project-info">
+                        <h3 data-lang="project3Title">响应式网站</h3>
+                        <p data-lang="project3Desc">适用于各种设备的全响应式网站设计。</p>
+                        <a href="#" class="btn-secondary" data-lang="projectDetails">查看详情</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 data-lang="contactTitle">联系方式</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p data-lang="contactDesc">如果您有任何问题或合作意向，请随时联系我。</p>
+                    <div class="contact-details">
+                        <p><strong data-lang="emailLabel">邮箱：</strong>kirineko@qq.com</p>
+                    </div>
+                    <div class="social-links">
+                        <h3 data-lang="socialTitle">社交媒体</h3>
+                        <a href="https://kirineko.github.io" target="_blank" class="social-link" data-lang="socialLink1">个人网页</a>
+                        <a href="mailto:kirineko@qq.com" class="social-link" data-lang="socialLink2">发送邮箱</a>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" data-lang-placeholder="formName" placeholder="您的姓名" required>
+                    <input type="email" data-lang-placeholder="formEmail" placeholder="您的邮箱" required>
+                    <textarea data-lang-placeholder="formMessage" placeholder="您的留言" required></textarea>
+                    <button type="submit" class="btn-primary" data-lang="formSubmit">发送</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p data-lang="footerText">&copy; 2023 个人作品集. 保留所有权利.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
